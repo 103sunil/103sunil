@@ -2,7 +2,7 @@
   <b>DevOps Engineer | AWS • Kubernetes • Terraform • GitOps</b>
 </p>
 
-# Hi, I'm Sunil Kumar 👋
+# Hi, I'm Sunil 👋
 
 DevOps Engineer focused on cloud infrastructure, automation, CI/CD pipelines, and Kubernetes deployments. I work with AWS, Terraform, Docker, and GitOps tools to build and manage reliable, scalable systems.
 
